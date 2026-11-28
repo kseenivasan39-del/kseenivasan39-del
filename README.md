@@ -1,149 +1,159 @@
 <div align="center">
 
-<!-- Aerospace × AI/ML Mission Control Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,45:0c192c,100:0284c7&height=190&section=header&text=ANISH%20SEENIVASAN&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Aerospace%20%26%20Autonomous%20Systems&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Anish Seenivasan Aerospace AI Header" />
+<img src="./assets/banner.svg" alt="Anish Seenivasan — Aerospace & AI/ML Portfolio" width="100%">
 
 <a href="https://github.com/kseenivasan39-del">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=%5BSYS%5D+ORBIT%3A+IITM+Aeronautics+%2B+UCEN+EEE+%2B+UoPeople+CS;%5BAI%5D++CORE%3A+LLM+Agents+%E2%80%A2+RAG+Pipelines+%E2%80%A2+Applied+ML;%5BAERO%5D+PAYLOADS%3A+Rocketry+(AirBORN)+%E2%80%A2+SAR+Telemetry+(CoastPulse);%5BOPS%5D++MISSION%3A+Back+End+%26+AI+Intern+%40+Datheon" alt="Mission Telemetry Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1100&color=22D3EE&center=true&vCenter=true&width=720&lines=AI+%2F+ML+Engineer+%C2%B7+Backend+%26+Full-Stack+Developer;Pursuing+Aeronautics+(IITM)+%C2%B7+EEE+(UCEN)+%C2%B7+CS+(UoPeople);Building+LLM+Systems%2C+SAR+Telemetry+%26+Aerospace+Tools" alt="Typing Animation" width="75%">
 </a>
 
-<br/>
-
 <p>
-  <img src="https://img.shields.io/badge/Domain-Aerospace%20%C3%97%20AI%2FML-0284c7?style=for-the-badge&logo=rocket&logoColor=white" alt="Aerospace x AI/ML" />
-  <img src="https://img.shields.io/badge/Focus-LLM%20Systems%20%26%20Backend-6366f1?style=for-the-badge&logo=openai&logoColor=white" alt="LLM Systems" />
-  <img src="https://img.shields.io/badge/Telemetry-SAR%20%26%20Cloud%20AWS-0ea5e9?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Cloud & SAR" />
+  Undergraduate engineer bridging <b>Applied AI / LLMs</b>, <b>Backend Architecture</b>, and <b>Aerospace Systems</b>—<br>
+  turning research concepts into production-ready software, telemetry dashboards, and autonomous workflows.
 </p>
 
+<img src="https://komarev.com/ghpvc/?username=kseenivasan39-del&label=Profile%20views&color=7c3aed&style=flat-square" alt="Profile views">
+<a href="https://github.com/kseenivasan39-del?tab=followers"><img src="https://img.shields.io/github/followers/kseenivasan39-del?style=flat-square&color=22d3ee&labelColor=050816&logo=github" alt="GitHub followers"></a>
+<a href="https://linkedin.com/in/anishseenivasan"><img src="https://img.shields.io/badge/LinkedIn-anishseenivasan-0a66c2?style=flat-square&logo=linkedin&labelColor=050816" alt="LinkedIn"></a>
+
+<img src="./assets/separators/aurora.svg" alt="" width="100%">
+
 </div>
 
----
+## About me
 
-### 🛰️ `FLIGHT_MANIFEST.yaml`
-
-```yaml
-pilot: "Anish Seenivasan"
-ground_station: "Nagercoil, Tamil Nadu, India"
-
-academic_tracks:
-  - "BS in Aeronautics — Indian Institute of Technology Madras (Pursuing)"
-  - "B.E. Electrical & Electronics Engineering — UCEN, Nagercoil (Pursuing)"
-  - "B.S. in Computer Science — University of the People (Pursuing)"
-
-active_missions:
-  - "Back End Developer Intern @ Datheon (Nov 2026 – Present)"
-  - "Campus Ambassador @ Techfest, IIT Bombay (Oct 2026 – Present)"
-  - "AWS Cloud Computing Intern @ EWB Edutech (Sep 2026 – Oct 2026)"
-
-mission_milestones:
-  - "PromptWars Virtual — Top 50 Leaderboard, Challenge 1 (GenAI Frameworks)"
-  - "Hacktoberfest Hack Day @ VIT Chennai — PPT Shortlisted"
-  - "Certs: SQL Advanced (HackerRank) • AWS Cloud Practitioner • Harvard CS50P"
-```
-
----
-
-### 🧠 Avionics & AI Stack
+- **Studying:** Pursuing **BS in Aeronautics** at **IIT Madras**, **B.E. in Electrical & Electronics Engineering** at **UCEN, Nagercoil**, and **B.S. in Computer Science** at **University of the People**.
+- **Working:** **Back End Developer Intern** at **Datheon** & **Campus Ambassador** for **Techfest, IIT Bombay**; previously **AWS Cloud Computing Intern** at **EWB Edutech**.
+- **Building:** Autonomous AI platforms (**Gemini**, **RAG**, **LLM APIs**), **SAR satellite** coastal intelligence, and student **rocketry/aerospace** systems.
+- **Achievements:** **PromptWars Virtual** Top 50 Leaderboard (Challenge 1) & **Hacktoberfest Hack Day** PPT Shortlisted at **VIT Chennai**.
+- **Certifications:** SQL Advanced (**HackerRank**), **AWS** Cloud Practitioner Essentials, **Harvard** CS50P, **IIT Madras** Data Science & AI.
 
 <div align="center">
-  <a href="https://github.com/kseenivasan39-del">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,kotlin,react,nextjs,tailwind,docker,aws,git,github,vscode&perline=13" alt="Tech Stack Icons" />
-  </a>
-  <br/><br/>
-  <code>LLM APIs & Gemini</code> · <code>RAG & Prompt Engineering</code> · <code>NumPy & Jupyter</code> · <code>SAR Remote Sensing</code> · <code>REST & Cloud Architecture</code>
+  <img src="./assets/terminal.svg" alt="Mission Terminal: Anish Seenivasan" width="84%">
 </div>
 
----
+<div align="center"><img src="./assets/separators/aurora.svg" alt="" width="100%"></div>
 
-### 🚀 Active Payloads (Featured Projects)
+## Tech stack
+
+<table>
+  <tr>
+    <td width="180"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,ts,js,cpp,kotlin&theme=dark" alt="Python, TypeScript, JavaScript, C++, Kotlin"> &nbsp;<sub>+ SQL</sub></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" alt="React, Next.js, Tailwind CSS, HTML5, CSS3"></td>
+  </tr>
+  <tr>
+    <td><b>AI / Data</b></td>
+    <td><code>Google Gemini</code> · <code>LLM APIs</code> · <code>RAG</code> · <code>Prompt Engineering</code> · <code>NumPy</code> · <code>Jupyter</code></td>
+  </tr>
+  <tr>
+    <td><b>Backend &amp; Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,nodejs,git,github,vscode&theme=dark" alt="AWS, Docker, Node.js, Git, GitHub, VS Code"> &nbsp;<sub>+ REST APIs</sub></td>
+  </tr>
+</table>
+
+<div align="center"><img src="./assets/separators/aurora.svg" alt="" width="100%"></div>
+
+## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kseenivasan39-del/AirBORN"><b>🚀 AirBORN — Aerospace Systems</b></a>
-      <br/>
-      <sub>Student rocket and aerospace systems platform engineered for propulsion, telemetry, and flight-vehicle initiatives.</sub>
-      <br/><br/>
-      <code>Aerospace</code> <code>HTML</code> <code>JavaScript</code>
+      <h3><a href="https://github.com/kseenivasan39-del/AirBORN">🚀 AirBORN</a></h3>
+      <p>Student rocket and aerospace systems platform for propulsion and flight-vehicle initiatives.</p>
+      <img src="https://skillicons.dev/icons?i=html,js&theme=dark" alt="HTML, JavaScript"><br>
+      <sub><b>Domain:</b> Aerospace &nbsp;·&nbsp; <a href="https://github.com/kseenivasan39-del/AirBORN">View Repository →</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/kseenivasan39-del/CoastPulse"><b>🛰️ CoastPulse — SAR Intelligence</b></a>
-      <br/>
-      <sub>NASA Space Apps coastal ecosystem intelligence platform analyzing Synthetic Aperture Radar (SAR) satellite observations.</sub>
-      <br/><br/>
-      <code>SAR Data</code> <code>TypeScript</code> <code>Python</code> <code>Docker</code>
+      <h3><a href="https://github.com/kseenivasan39-del/CoastPulse">🛰️ CoastPulse</a></h3>
+      <p>NASA Space Apps coastal ecosystem intelligence from Synthetic Aperture Radar (SAR) observations.</p>
+      <img src="https://skillicons.dev/icons?i=ts,py,docker&theme=dark" alt="TypeScript, Python, Docker"><br>
+      <sub><b>Domain:</b> SAR / Remote Sensing &nbsp;·&nbsp; <a href="https://github.com/kseenivasan39-del/CoastPulse">View Repository →</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kseenivasan39-del/Paypilot"><b>🤖 Paypilot — Autonomous AI Escrow</b></a>
-      <br/>
-      <sub>AI-driven escrow & dispute resolution engine powered by Google Gemini and PayPal SDK with automated deliverable verification.</sub>
-      <br/><br/>
-      <code>Gemini AI</code> <code>TypeScript</code> <code>Python</code> <code>PayPal SDK</code>
+      <h3><a href="https://github.com/kseenivasan39-del/Paypilot">🤖 Paypilot</a></h3>
+      <p>Autonomous AI-driven escrow &amp; dispute resolution platform powered by Google Gemini and PayPal SDK.</p>
+      <img src="https://skillicons.dev/icons?i=ts,py&theme=dark" alt="TypeScript, Python"><br>
+      <sub><b>Domain:</b> AI Agents / FinTech &nbsp;·&nbsp; <a href="https://github.com/kseenivasan39-del/Paypilot">View Repository →</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/kseenivasan39-del/MediWell-AI"><b>🧬 MediWell-AI — Clinical Drift AI</b></a>
-      <br/>
-      <sub>Condition-aware preventive wellness platform with clinical drift detection, Gemini AI coaching, and Google Calendar sync.</sub>
-      <br/><br/>
-      <code>Python</code> <code>Gemini AI</code> <code>TypeScript</code>
+      <h3><a href="https://github.com/kseenivasan39-del/MediWell-AI">🧬 MediWell-AI</a></h3>
+      <p>Condition-aware preventive wellness platform with clinical drift detection and Gemini AI coaching.</p>
+      <img src="https://skillicons.dev/icons?i=py,ts&theme=dark" alt="Python, TypeScript"><br>
+      <sub><b>Domain:</b> Applied AI / HealthTech &nbsp;·&nbsp; <a href="https://github.com/kseenivasan39-del/MediWell-AI">View Repository →</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/kseenivasan39-del/DeliverFlow-"><b>⚡ DeliverFlow- — AI Data Engine</b></a>
-      <br/>
-      <sub>Evidence-driven AI product intelligence pipeline that extracts, validates, and structures messy data into commerce catalogs.</sub>
-      <br/><br/>
-      <code>AI Pipeline</code> <code>TypeScript</code> <code>Python</code>
+      <h3><a href="https://github.com/kseenivasan39-del/DeliverFlow-">⚡ DeliverFlow-</a></h3>
+      <p>Evidence-driven AI product intelligence engine extracting and standardizing unstructured commerce data.</p>
+      <img src="https://skillicons.dev/icons?i=ts,py&theme=dark" alt="TypeScript, Python"><br>
+      <sub><b>Domain:</b> AI Data Pipelines &nbsp;·&nbsp; <a href="https://github.com/kseenivasan39-del/DeliverFlow-">View Repository →</a></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/kseenivasan39-del/StopScroll"><b>📱 StopScroll — Mindful Android</b></a>
-      <br/>
-      <sub>Native Kotlin Android application designed around screen-time awareness and intentional device usage.</sub>
-      <br/><br/>
-      <code>Kotlin</code> <code>Android</code>
+      <h3><a href="https://github.com/kseenivasan39-del/StopScroll">📱 StopScroll</a></h3>
+      <p>Native Kotlin Android application built to encourage screen-time awareness and mindful device habits.</p>
+      <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" alt="Kotlin, Android"><br>
+      <sub><b>Domain:</b> Mobile / Android &nbsp;·&nbsp; <a href="https://github.com/kseenivasan39-del/StopScroll">View Repository →</a></sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>📡 Secondary Orbit — Additional Repositories</b></summary>
-<br/>
+<summary><b>More repositories</b> — Sustainability, Campus &amp; Civic Tech</summary>
+<br>
 
-| Payload | Mission | Stack |
+| Repository | Focus | Stack |
 | :--- | :--- | :--- |
-| [**Carbonwise**](https://github.com/kseenivasan39-del/Carbonwise) | Sustainability & carbon footprint intelligence | `Python` `TypeScript` `Docker` |
-| [**ACAS-Placement-Portal**](https://github.com/kseenivasan39-del/ACAS-Placement-Portal) | Campus placement & recruitment portal | `TypeScript` `Python` `Docker` |
+| [**Carbonwise**](https://github.com/kseenivasan39-del/Carbonwise) | Carbon footprint &amp; sustainability analytics | `Python` `TypeScript` `Docker` |
+| [**ACAS-Placement-Portal**](https://github.com/kseenivasan39-del/ACAS-Placement-Portal) | Campus placement &amp; recruitment portal | `TypeScript` `Python` `Docker` |
 | [**EventWise-AI**](https://github.com/kseenivasan39-del/EventWise-AI) | AI-powered event operations platform | `TypeScript` |
-| [**BANTAY-PH**](https://github.com/kseenivasan39-del/BANTAY-PH) | Intelligent flood control & early warning system | `Civic Tech` |
+| [**BANTAY-PH**](https://github.com/kseenivasan39-del/BANTAY-PH) | Intelligent flood control &amp; early warning system | `Civic Tech` |
 
 </details>
 
----
+<div align="center"><img src="./assets/separators/aurora.svg" alt="" width="100%"></div>
 
-### 📡 Orbital Telemetry (GitHub Analytics)
+## GitHub activity
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=kseenivasan39-del&show_icons=true&theme=github_dark&hide_border=true&bg_color=030712&title_color=38bdf8&icon_color=818cf8&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kseenivasan39-del&layout=compact&theme=github_dark&hide_border=true&bg_color=030712&title_color=38bdf8&langs_count=8" alt="Top Languages" />
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img width="100%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kseenivasan39-del&show_icons=true&theme=github_dark&hide_border=true&bg_color=050816&title_color=22d3ee&icon_color=818cf8&include_all_commits=true">
+    </td>
+    <td width="50%" align="center">
+      <img width="100%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kseenivasan39-del&layout=compact&theme=github_dark&hide_border=true&bg_color=050816&title_color=22d3ee&langs_count=8">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="100%" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=kseenivasan39-del&theme=dark&background=050816&ring=A855F7&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=1E2A4A&border=1E2A4A">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kseenivasan39-del&bg_color=050816&color=94a3b8&line=22d3ee&point=a855f7&area=true&hide_border=true">
+    </td>
+  </tr>
+</table>
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kseenivasan39-del&bg_color=030712&color=94a3b8&line=0284c7&point=38bdf8&area=true&hide_border=true" width="96%" alt="Telemetry Activity Graph" />
-</div>
+<div align="center"><img src="./assets/separators/aurora.svg" alt="" width="100%"></div>
 
----
-
-### 📻 Ground Station Comms
+## Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-kseenivasan39--del-030712?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kseenivasan39-del)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-anishseenivasan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anishseenivasan)
-[![Email](https://img.shields.io/badge/Email-kseenivasan39%40gmail.com-0284c7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kseenivasan39@gmail.com)
+<a href="https://github.com/kseenivasan39-del"><img src="https://img.shields.io/badge/GitHub-kseenivasan39--del-050816?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=050816&color=1e2a4a" alt="GitHub"></a>
+<a href="https://linkedin.com/in/anishseenivasan"><img src="https://img.shields.io/badge/LinkedIn-anishseenivasan-050816?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=050816&color=1e2a4a" alt="LinkedIn"></a>
+<a href="mailto:kseenivasan39@gmail.com"><img src="https://img.shields.io/badge/Email-kseenivasan39%40gmail.com-050816?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=050816&color=1e2a4a" alt="Email"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,45:0c192c,100:0284c7&height=95&section=footer" width="100%" alt="Aerospace Footer" />
+<br><br>
+<sub>Aerospace × AI/ML — Always learning, always shipping.</sub>
 
 </div>
