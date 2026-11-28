@@ -9,14 +9,13 @@
   <line x1="293" y1="20" x2="293" y2="175" stroke="#1e3a8a" stroke-width="1"/>
   <line x1="586" y1="20" x2="586" y2="175" stroke="#1e3a8a" stroke-width="1"/>
 
-  <!-- Col 1: AI Neural Core -->
+  <!-- Col 1: AI Chip -->
   <text x="26" y="34" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#7dd3fc">01 // AI &amp; MACHINE LEARNING</text>
   <g transform="translate(146, 84)">
     <rect x="-24" y="-24" width="48" height="48" rx="8" fill="#0c2447" stroke="#38bdf8" stroke-width="1.8"/>
     <rect x="-12" y="-12" width="24" height="24" rx="4" fill="#2563eb" stroke="#ffffff" stroke-width="1.2">
       <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
     </rect>
-    <!-- Chip Pins -->
     <g stroke="#7dd3fc" stroke-width="2">
       <line x1="-34" y1="-12" x2="-24" y2="-12"/><line x1="-34" y1="0" x2="-24" y2="0"/><line x1="-34" y1="12" x2="-24" y2="12"/>
       <line x1="24" y1="-12" x2="34" y2="-12"/><line x1="24" y1="0" x2="34" y2="0"/><line x1="24" y1="12" x2="34" y2="12"/>
@@ -27,10 +26,9 @@
   <text x="26" y="146" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="800" fill="#ffffff">AI / ML &amp; LLM Systems</text>
   <text x="26" y="168" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#bae6fd">Python · Gemini · RAG · NumPy</text>
 
-  <!-- Col 2: Aerospace Rocket & Orbit -->
+  <!-- Col 2: Rocket & Orbit -->
   <text x="319" y="34" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#38bdf8">02 // AEROSPACE &amp; ROCKETRY</text>
   <ellipse cx="440" cy="84" rx="96" ry="24" fill="none" stroke="#1e40af" stroke-width="1.4" stroke-dasharray="5 4" transform="rotate(-14 440 84)"/>
-  <!-- Mini Rocket in Center -->
   <g transform="translate(440, 84) rotate(25)">
     <path d="M -4 16 Q 0 30, 4 16 Z" fill="#38bdf8"><animate attributeName="opacity" values="0.5;1;0.5" dur="0.5s" repeatCount="indefinite"/></path>
     <path d="M -9 8 L -15 18 L -7 14 Z" fill="#2563eb"/>
@@ -42,24 +40,20 @@
   <text x="319" y="146" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="800" fill="#ffffff">Rocketry &amp; SAR Orbit</text>
   <text x="319" y="168" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#bae6fd">IITM Aero · AirBORN · CoastPulse</text>
 
-  <!-- Col 3: Printed Circuit Board (PCB) -->
+  <!-- Col 3: PCB -->
   <text x="612" y="34" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#ffffff">03 // PCB &amp; ELECTRONICS</text>
-  <!-- PCB Traces & Vias -->
   <g fill="none" stroke="#1e40af" stroke-width="2">
     <path d="M 612 66 L 656 66 L 672 82 L 714 82"/>
     <path d="M 612 96 L 648 96 L 664 96 L 714 96"/>
     <path d="M 852 106 L 804 106 L 788 90 L 766 90"/>
     <path d="M 852 72 L 808 72 L 792 82 L 766 82"/>
   </g>
-  <!-- Central IC Package -->
   <rect x="714" y="66" width="52" height="40" rx="5" fill="#0c2447" stroke="#38bdf8" stroke-width="1.6"/>
   <text x="740" y="90" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#ffffff">EEE</text>
-  <!-- Solder Pads -->
   <g fill="#07162e" stroke="#7dd3fc" stroke-width="1.6">
     <circle cx="612" cy="66" r="4"/><circle cx="612" cy="96" r="4"/>
     <circle cx="852" cy="72" r="4"/><circle cx="852" cy="106" r="4"/>
   </g>
-  <!-- Flowing Current Pulses on PCB -->
   <circle r="3.5" fill="#ffffff"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#pcbFlow1"/></animateMotion></circle>
   <circle r="3.5" fill="#38bdf8"><animateMotion dur="2.1s" repeatCount="indefinite"><mpath href="#pcbFlow2"/></animateMotion></circle>
 
