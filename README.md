@@ -1,18 +1,18 @@
 <div align="center">
 
 <a href="https://github.com/kseenivasan39-del?tab=repositories">
-  <img src="./assets/v3/hero.svg" alt="Anish Seenivasan — Emerald & Lime Engineering Portfolio" width="100%">
+  <img src="./assets/v4/hero.svg" alt="Anish Seenivasan — Blue, Sky Blue & White Portfolio" width="100%">
 </a>
 
 <br><br>
 
-<a href="https://linkedin.com/in/anishseenivasan"><img src="https://img.shields.io/badge/LinkedIn-anishseenivasan-061813?style=for-the-badge&logo=linkedin&logoColor=34d399" alt="LinkedIn"></a>
-<a href="mailto:kseenivasan39@gmail.com"><img src="https://img.shields.io/badge/Email-kseenivasan39%40gmail.com-061813?style=for-the-badge&logo=gmail&logoColor=a3e635" alt="Email"></a>
-<a href="https://github.com/kseenivasan39-del?tab=repositories"><img src="https://img.shields.io/badge/Repositories-25-10b981?style=for-the-badge&logo=github&logoColor=030d0a" alt="Repositories"></a>
+<a href="https://linkedin.com/in/anishseenivasan"><img src="https://img.shields.io/badge/LinkedIn-anishseenivasan-0a1c3a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"></a>
+<a href="mailto:kseenivasan39@gmail.com"><img src="https://img.shields.io/badge/Email-kseenivasan39%40gmail.com-0a1c3a?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email"></a>
+<a href="https://github.com/kseenivasan39-del?tab=repositories"><img src="https://img.shields.io/badge/Repositories-25-2563eb?style=for-the-badge&logo=github&logoColor=ffffff" alt="Repositories"></a>
 
 <br><br>
 
-<img src="./assets/v3/showcase.svg" alt="AI/ML, Aerospace, and Electrical Engineering Showcase" width="100%">
+<img src="./assets/v4/showcase.svg" alt="AI/ML, Aerospace, and Electrical Engineering Showcase" width="100%">
 
 <br><br>
 
@@ -67,16 +67,16 @@
 
 <br>
 
-<img width="64%" alt="Total Contributions & Streak" src="https://streak-stats.demolab.com/?user=kseenivasan39-del&theme=dark&background=04110E&border=134E3A&stroke=134E3A&ring=10B981&fire=A3E635&currStreakLabel=34D399&currStreakNum=FAFAFA&sideNums=FAFAFA&sideLabels=A7F3D0&dates=6EE7B7&border_radius=14">
+<img width="64%" alt="Total Contributions & Streak" src="https://streak-stats.demolab.com/?user=kseenivasan39-del&theme=dark&background=07162E&border=1D4ED8&stroke=1E3A8A&ring=38BDF8&fire=FFFFFF&currStreakLabel=7DD3FC&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=BAE6FD&dates=7DD3FC&border_radius=14">
 
 <br><br>
 
-<img width="100%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kseenivasan39-del&bg_color=04110e&color=a7f3d0&line=10b981&point=a3e635&area=true&border_color=134e3a&radius=14">
+<img width="100%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kseenivasan39-del&bg_color=07162e&color=bae6fd&line=38bdf8&point=ffffff&area=true&border_color=1d4ed8&radius=14">
 
 <br><br>
 
 <a href="mailto:kseenivasan39@gmail.com">
-  <img src="./assets/v3/footer.svg" alt="Contact Footer" width="100%">
+  <img src="./assets/v4/footer.svg" alt="Contact Footer" width="100%">
 </a>
 
 </div>
