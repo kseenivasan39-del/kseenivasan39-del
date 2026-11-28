@@ -1,70 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="380">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="100%">
   <defs>
-    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050816"/>
-      <stop offset="60%" stop-color="#091124"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#070d1f"/>
       <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="65%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#818cf8"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
     </linearGradient>
-    <radialGradient id="orbGlow" cx="80%" cy="45%" r="42%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="nebula1" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1e293b" fill-opacity="0.8"/>
+    <radialGradient id="nebula2" cx="85%" cy="70%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.45"/>
     </pattern>
+    <path id="heroSatPath" d="M 790 165 A 150 42 -12 1 1 1090 165 A 150 42 -12 1 1 790 165"/>
   </defs>
 
-  <rect width="1200" height="380" rx="20" fill="url(#heroBg)" stroke="#1e293b" stroke-width="1.5"/>
-  <rect width="1200" height="380" rx="20" fill="url(#dotGrid)"/>
-  <rect width="1200" height="380" rx="20" fill="url(#orbGlow)"/>
+  <rect width="1200" height="430" rx="22" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect width="1200" height="430" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="430" rx="22" fill="url(#nebula1)"/>
+  <rect width="1200" height="430" rx="22" fill="url(#nebula2)"/>
 
-  <!-- Left Column: Editorial Web Hero -->
-  <rect x="48" y="42" width="248" height="28" rx="14" fill="#0f172a" stroke="#1e3a5f"/>
-  <text x="64" y="60" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#38bdf8">AI / ML &amp; AEROSPACE SYSTEMS</text>
+  <!-- Subtle Starfield -->
+  <g fill="#e2e8f0">
+    <circle cx="660" cy="78" r="1.2" opacity="0.6"/>
+    <circle cx="710" cy="145" r="1" opacity="0.4"/>
+    <circle cx="1140" cy="92" r="1.5" opacity="0.7"/>
+    <circle cx="1080" cy="48" r="1" opacity="0.5"/>
+    <circle cx="620" cy="360" r="1.3" opacity="0.4"/>
+    <circle cx="980" cy="390" r="1.1" opacity="0.5"/>
+  </g>
 
-  <text x="48" y="122" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="44" font-weight="800" fill="url(#titleGrad)">Engineering Intelligence</text>
-  <text x="48" y="172" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="44" font-weight="800" fill="#f8fafc">for Earth &amp; Orbit.</text>
+  <!-- Integrated Top Navbar -->
+  <line x1="36" y1="68" x2="1164" y2="68" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="52" cy="38" r="6" fill="#22d3ee"/>
+  <circle cx="52" cy="38" r="11" fill="none" stroke="#22d3ee" stroke-opacity="0.4">
+    <animate attributeName="r" values="9;14;9" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.6;0.1;0.6" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="74" y="43" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="800" fill="#f8fafc" letter-spacing="1.8">ANISH.AERO</text>
 
-  <text x="48" y="216" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="16.5" fill="#94a3b8">I'm Anish Seenivasan — building LLM agents, SAR satellite telemetry,</text>
-  <text x="48" y="240" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="16.5" fill="#94a3b8">and scalable backends across Python, TypeScript, AWS, and Aerospace.</text>
+  <g font-family="'JetBrains Mono', monospace" font-size="12" fill="#94a3b8">
+    <text x="390" y="42">01 // DISCIPLINES</text>
+    <text x="555" y="42">02 // CREDENTIALS</text>
+    <text x="725" y="42">03 // PAYLOADS</text>
+    <text x="870" y="42">04 // TELEMETRY</text>
+  </g>
 
-  <!-- CTA Buttons (Visual) -->
-  <rect x="48" y="276" width="196" height="44" rx="10" fill="#0284c7"/>
-  <text x="146" y="303" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Explore Systems →</text>
+  <rect x="1008" y="21" width="156" height="32" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.6"/>
+  <circle cx="1028" cy="37" r="4" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1040" y="41" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#e2e8f0">OPEN TO INTERN</text>
 
-  <rect x="258" y="276" width="246" height="44" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
-  <text x="381" y="303" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#cbd5e1">kseenivasan39@gmail.com</text>
+  <!-- Left Hero Content -->
+  <rect x="48" y="102" width="268" height="28" rx="14" fill="#0f172a" stroke="#1e3a5f"/>
+  <text x="64" y="120" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#38bdf8">AI / ML × AEROSPACE ENGINEER</text>
 
-  <!-- Right Column: Live Telemetry UI Card -->
-  <rect x="756" y="38" width="396" height="304" rx="16" fill="#070b14" stroke="#1e293b" stroke-width="1.4"/>
-  <rect x="756" y="38" width="396" height="40" rx="16" fill="#0f172a"/>
-  <rect x="756" y="64" width="396" height="14" fill="#0f172a"/>
-  <text x="778" y="63" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#38bdf8">● TELEMETRY // LIVE_STATUS</text>
-  <text x="1130" y="63" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b">v2026.11</text>
+  <text x="48" y="180" font-family="'Segoe UI', Inter, sans-serif" font-size="46" font-weight="800" fill="url(#titleGrad)">Engineering Intelligence</text>
+  <text x="48" y="232" font-family="'Segoe UI', Inter, sans-serif" font-size="46" font-weight="800" fill="#f8fafc">for Earth &amp; Orbit.</text>
 
-  <!-- Trajectory SVG inside card -->
-  <path d="M 784 162 Q 875 94, 965 136 T 1124 102" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
-  <path d="M 784 162 Q 875 94, 965 136 T 1124 102 L 1124 176 L 784 176 Z" fill="#22d3ee" fill-opacity="0.08"/>
-  <circle cx="1124" cy="102" r="5" fill="#38bdf8"/>
-  <circle cx="1124" cy="102" r="10" fill="none" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="48" y="276" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" fill="#94a3b8">I'm Anish Seenivasan — building autonomous LLM systems, SAR satellite</text>
+  <text x="48" y="300" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" fill="#94a3b8">telemetry, and scalable backends across Python, TypeScript, and AWS.</text>
 
-  <!-- Telemetry Metrics -->
+  <!-- Primary & Secondary CTA -->
+  <rect x="48" y="336" width="218" height="46" rx="11" fill="url(#btnGrad)"/>
+  <text x="157" y="364" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff">Explore 22 Payloads →</text>
+
+  <rect x="282" y="336" width="248" height="46" rx="11" fill="#070b14" stroke="#334155" stroke-width="1.3"/>
+  <text x="406" y="364" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#cbd5e1">kseenivasan39@gmail.com</text>
+
+  <!-- Right Column: Glassmorphic Mission Telemetry Panel -->
+  <rect x="748" y="96" width="408" height="296" rx="18" fill="#050816" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="748" y="96" width="408" height="40" rx="18" fill="#0f172a"/>
+  <rect x="748" y="122" width="408" height="14" fill="#0f172a"/>
+  <circle cx="770" cy="116" r="4.5" fill="#22d3ee"/>
+  <text x="784" y="120" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#38bdf8">MISSION_CONTROL // LIVE</text>
+  <text x="1136" y="120" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b">ALT: LEO</text>
+
+  <!-- Orbiting Satellite Visual inside Telemetry Panel -->
+  <ellipse cx="940" cy="165" rx="150" ry="42" fill="none" stroke="#1e3a5f" stroke-width="1.2" stroke-dasharray="5 4" transform="rotate(-12 940 165)"/>
+  <circle cx="940" cy="165" r="20" fill="#0c4a6e" fill-opacity="0.5" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="940" cy="165" r="5" fill="#22d3ee"/>
+  <circle r="4.5" fill="#a855f7">
+    <animateMotion dur="5s" repeatCount="indefinite"><mpath href="#heroSatPath"/></animateMotion>
+  </circle>
+
+  <!-- Telemetry Readouts -->
   <g font-family="'JetBrains Mono', monospace" font-size="12">
-    <rect x="778" y="192" width="168" height="58" rx="10" fill="#0f172a" stroke="#1e293b"/>
-    <text x="792" y="214" fill="#64748b" font-size="10.5">CURRENT_ROLE</text>
-    <text x="792" y="235" fill="#34d399" font-weight="700">Datheon Intern</text>
+    <rect x="770" y="232" width="174" height="62" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="784" y="254" fill="#64748b" font-size="10.5">ACTIVE_MISSION</text>
+    <text x="784" y="276" fill="#34d399" font-weight="700">Datheon Intern</text>
 
-    <rect x="960" y="192" width="170" height="58" rx="10" fill="#0f172a" stroke="#1e293b"/>
-    <text x="974" y="214" fill="#64748b" font-size="10.5">PRIMARY_TRACKS</text>
-    <text x="974" y="235" fill="#e2e8f0" font-weight="700">Aero · EEE · CS</text>
+    <rect x="958" y="232" width="176" height="62" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="972" y="254" fill="#64748b" font-size="10.5">DEGREE_TRACKS</text>
+    <text x="972" y="276" fill="#e2e8f0" font-weight="700">Aero · EEE · CS</text>
 
-    <rect x="778" y="262" width="352" height="58" rx="10" fill="#0f172a" stroke="#1e293b"/>
-    <text x="792" y="284" fill="#64748b" font-size="10.5">CORE_STACK</text>
-    <text x="792" y="305" fill="#818cf8" font-weight="600">Python · TypeScript · Gemini · AWS · Docker</text>
+    <rect x="770" y="306" width="364" height="62" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="784" y="328" fill="#64748b" font-size="10.5">SYSTEM_STACK</text>
+    <text x="784" y="350" fill="#818cf8" font-weight="600">Python · TypeScript · Gemini · AWS · Docker</text>
   </g>
 </svg>
