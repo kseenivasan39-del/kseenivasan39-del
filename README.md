@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/kseenivasan39-del?tab=repositories">
-  <img src="./assets/v8/hero.svg" alt="Anish Seenivasan — Rocket, PCB & AI Portfolio" width="100%">
+  <img src="./assets/v9/hero.svg" alt="Anish Seenivasan — Rocket, PCB & AI Portfolio" width="100%">
 </a>
 
 <br><br>
@@ -12,24 +12,17 @@
 
 <br><br>
 
-<img src="./assets/v8/showcase.svg" alt="AI/ML Chip, Rocket Orbit, and PCB Circuits" width="100%">
+<img src="./assets/v9/showcase.svg" alt="AI/ML Chip, Rocket Orbit, and PCB Circuits" width="100%">
 
 <br><br>
 
-<table width="100%" cellspacing="12" cellpadding="10" border="0">
-  <tr>
-    <td width="52%" valign="middle">
-      <img src="./assets/v8/lang-usage.svg" alt="Language Usage %" width="100%">
-    </td>
-    <td width="48%" align="center" valign="middle">
-      <sub><code>LANGUAGES &amp; TECH_LOGOS</code></sub>
-      <br><br>
-      <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,kotlin,html,css,react,nextjs,tailwind,nodejs,docker,aws,git,vscode&perline=5&theme=dark" alt="Languages & Tech Stack Logos" />
-    </td>
-  </tr>
-</table>
+<img src="./assets/v9/lang-usage.svg" alt="Language Usage %" width="100%">
 
-<br>
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,cpp,kotlin,html,css,react,nextjs,tailwind,nodejs,docker,aws,git,vscode&perline=15&theme=dark" alt="Languages & Tech Stack Logos" />
+
+<br><br>
 
 <table width="100%" cellspacing="10" cellpadding="14" border="0">
   <tr>
@@ -91,7 +84,7 @@
 <br><br>
 
 <a href="mailto:kseenivasan39@gmail.com">
-  <img src="./assets/v8/footer.svg" alt="Contact Footer" width="100%">
+  <img src="./assets/v9/footer.svg" alt="Contact Footer" width="100%">
 </a>
 
 </div>
