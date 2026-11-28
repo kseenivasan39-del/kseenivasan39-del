@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/kseenivasan39-del?tab=repositories">
-  <img src="./assets/v6/hero.svg" alt="Anish Seenivasan — Rocket, PCB & AI Portfolio" width="100%">
+  <img src="./assets/v7/hero.svg" alt="Anish Seenivasan — Rocket, PCB & AI Portfolio" width="100%">
 </a>
 
 <br><br>
@@ -12,13 +12,24 @@
 
 <br><br>
 
-<img src="./assets/v6/showcase.svg" alt="AI/ML Chip, Rocket Orbit, and PCB Circuits" width="100%">
+<img src="./assets/v7/showcase.svg" alt="AI/ML Chip, Rocket Orbit, and PCB Circuits" width="100%">
 
 <br><br>
 
-<img src="./assets/v6/languages.svg" alt="Language Usage % & Known Stack" width="100%">
+<table width="100%" cellspacing="12" cellpadding="10" border="0">
+  <tr>
+    <td width="52%" valign="middle">
+      <img src="./assets/v7/lang-usage.svg" alt="Language Usage %" width="100%">
+    </td>
+    <td width="48%" align="center" valign="middle">
+      <sub><code>LANGUAGES &amp; TECH_LOGOS</code></sub>
+      <br><br>
+      <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,kotlin,html,css,react,nextjs,tailwind,nodejs,docker,aws,git,vscode&perline=5&theme=dark" alt="Languages & Tech Stack Logos" />
+    </td>
+  </tr>
+</table>
 
-<br><br>
+<br>
 
 <table width="100%" cellspacing="10" cellpadding="14" border="0">
   <tr>
@@ -80,7 +91,7 @@
 <br><br>
 
 <a href="mailto:kseenivasan39@gmail.com">
-  <img src="./assets/v6/footer.svg" alt="Contact Footer" width="100%">
+  <img src="./assets/v7/footer.svg" alt="Contact Footer" width="100%">
 </a>
 
 </div>
