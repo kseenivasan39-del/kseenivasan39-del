@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090608"/>
+      <stop offset="60%" stop-color="#120b10"/>
+      <stop offset="100%" stop-color="#1a0f16"/>
+    </linearGradient>
+    <linearGradient id="marsGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <radialGradient id="marsGlow" cx="84%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#2d1b24" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="280" rx="18" fill="url(#bg)" stroke="#331d28" stroke-width="1.5"/>
+  <rect width="880" height="280" rx="18" fill="url(#grid)"/>
+  <rect width="880" height="280" rx="18" fill="url(#marsGlow)"/>
+  <rect x="36" y="0" width="160" height="3" rx="1.5" fill="#f43f5e"/>
+
+  <!-- Status Pill -->
+  <rect x="36" y="28" width="256" height="28" rx="14" fill="#180e14" stroke="#4c2638"/>
+  <circle cx="54" cy="42" r="4.5" fill="#2dd4bf">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="68" y="46" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#fce7f3">ONLINE · DATHEON BACKEND INTERN</text>
+
+  <!-- Large Crisp Typography -->
+  <text x="36" y="106" font-family="'Segoe UI', Inter, sans-serif" font-size="42" font-weight="800" fill="url(#marsGrad)">Anish Seenivasan</text>
+  <text x="36" y="142" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="#2dd4bf">AERONAUTICS (IITM)  ·  EEE (UCEN)  ·  CS (UoPeople)</text>
+  <text x="36" y="180" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" fill="#e2d4dc">Building autonomous AI platforms, SAR satellite telemetry,</text>
+  <text x="36" y="204" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" fill="#e2d4dc">and scalable backends with Python, TypeScript &amp; AWS.</text>
+
+  <!-- CTA Pill -->
+  <rect x="36" y="224" width="224" height="36" rx="8" fill="#f43f5e"/>
+  <text x="148" y="247" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Explore 22 Repositories →</text>
+
+  <!-- Right Animated Mars Radar Scope -->
+  <g transform="translate(730, 142)">
+    <circle cx="0" cy="0" r="88" fill="#090608" fill-opacity="0.75" stroke="#331d28" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="62" fill="none" stroke="#331d28" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#4c2638" stroke-width="1"/>
+    <line x1="-88" y1="0" x2="88" y2="0" stroke="#331d28" stroke-width="1"/>
+    <line x1="0" y1="-88" x2="0" y2="88" stroke="#331d28" stroke-width="1"/>
+
+    <!-- Rotating Radar Sweep -->
+    <g>
+      <path d="M 0 0 L 0 -86 A 86 86 0 0 1 74 -44 Z" fill="url(#sweepGrad)"/>
+      <line x1="0" y1="0" x2="0" y2="-86" stroke="#fb7185" stroke-width="1.8"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Blips -->
+    <circle cx="38" cy="-32" r="4" fill="#2dd4bf">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-46" cy="24" r="3.5" fill="#fb7185">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="4.5" fill="#f43f5e"/>
+  </g>
+</svg>

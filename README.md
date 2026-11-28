@@ -6,9 +6,9 @@
 
 <br><br>
 
-<a href="https://linkedin.com/in/anishseenivasan"><img src="https://img.shields.io/badge/LinkedIn-anishseenivasan-18181b?style=for-the-badge&logo=linkedin&logoColor=f59e0b" alt="LinkedIn"></a>
-<a href="mailto:kseenivasan39@gmail.com"><img src="https://img.shields.io/badge/Email-kseenivasan39%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=10b981" alt="Email"></a>
-<a href="https://github.com/kseenivasan39-del?tab=repositories"><img src="https://img.shields.io/badge/Repositories-22-f59e0b?style=for-the-badge&logo=github&logoColor=09090b" alt="Repositories"></a>
+<a href="https://linkedin.com/in/anishseenivasan"><img src="https://img.shields.io/badge/LinkedIn-anishseenivasan-180e14?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn"></a>
+<a href="mailto:kseenivasan39@gmail.com"><img src="https://img.shields.io/badge/Email-kseenivasan39%40gmail.com-180e14?style=for-the-badge&logo=gmail&logoColor=fb7185" alt="Email"></a>
+<a href="https://github.com/kseenivasan39-del?tab=repositories"><img src="https://img.shields.io/badge/Repositories-22-f43f5e?style=for-the-badge&logo=github&logoColor=ffffff" alt="Repositories"></a>
 
 <br><br>
 
@@ -67,11 +67,11 @@
 
 <br>
 
-<img width="64%" alt="Total Contributions & Streak" src="https://streak-stats.demolab.com/?user=kseenivasan39-del&theme=dark&background=0C0C0E&border=27272A&stroke=27272A&ring=F59E0B&fire=10B981&currStreakLabel=F59E0B&currStreakNum=FAFAFA&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A&border_radius=14">
+<img width="64%" alt="Total Contributions & Streak" src="https://streak-stats.demolab.com/?user=kseenivasan39-del&theme=dark&background=0D080B&border=331D28&stroke=331D28&ring=F43F5E&fire=2DD4BF&currStreakLabel=FB7185&currStreakNum=FAFAFA&sideNums=FAFAFA&sideLabels=C4B5BD&dates=9F8693&border_radius=14">
 
 <br><br>
 
-<img width="100%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kseenivasan39-del&bg_color=0c0c0e&color=a1a1aa&line=f59e0b&point=10b981&area=true&border_color=27272a&radius=14">
+<img width="100%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kseenivasan39-del&bg_color=0d080b&color=c4b5bd&line=f43f5e&point=2dd4bf&area=true&border_color=331d28&radius=14">
 
 <br><br>
 
