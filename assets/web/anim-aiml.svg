@@ -1,55 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 245" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 205" width="100%">
   <defs>
-    <linearGradient id="aiTop" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#818cf8"/>
-    </linearGradient>
-    <radialGradient id="aiGlow" cx="50%" cy="45%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <path id="p1" d="M 60 72 L 155 58 L 245 86 L 320 105"/>
-    <path id="p2" d="M 60 105 L 155 105 L 245 86 L 320 105"/>
-    <path id="p3" d="M 60 138 L 155 152 L 245 124 L 320 105"/>
-    <path id="p4" d="M 60 105 L 155 152 L 245 124 L 320 105"/>
+    <path id="p1" d="M 44 66 L 138 52 L 232 82"/>
+    <path id="p2" d="M 44 102 L 138 102 L 232 82"/>
+    <path id="p3" d="M 44 102 L 138 126 L 232 108"/>
   </defs>
+  <rect width="280" height="205" rx="14" fill="#070b14" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="20" y="0" width="90" height="3" rx="1.5" fill="#22d3ee"/>
+  <text x="18" y="30" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#22d3ee">01 // AI &amp; ML</text>
 
-  <rect width="380" height="245" rx="18" fill="#070b14" stroke="#1e293b" stroke-width="1.5"/>
-  <rect width="380" height="245" rx="18" fill="url(#aiGlow)"/>
-  <rect x="28" y="0" width="120" height="3" rx="1.5" fill="url(#aiTop)"/>
-
-  <text x="24" y="34" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#22d3ee">01 // AI &amp; MACHINE LEARNING</text>
-
-  <!-- Neural Network Edges -->
-  <g stroke="#1e3a5f" stroke-width="1.3" fill="none">
-    <line x1="60" y1="72" x2="155" y2="58"/><line x1="60" y1="72" x2="155" y2="105"/>
-    <line x1="60" y1="105" x2="155" y2="58"/><line x1="60" y1="105" x2="155" y2="105"/><line x1="60" y1="105" x2="155" y2="152"/>
-    <line x1="60" y1="138" x2="155" y2="105"/><line x1="60" y1="138" x2="155" y2="152"/>
-    <line x1="155" y1="58" x2="245" y2="86"/><line x1="155" y1="105" x2="245" y2="86"/><line x1="155" y1="105" x2="245" y2="124"/>
-    <line x1="155" y1="152" x2="245" y2="124"/>
-    <line x1="245" y1="86" x2="320" y2="105"/><line x1="245" y1="124" x2="320" y2="105"/>
+  <g stroke="#1e3a5f" stroke-width="1.4" fill="none">
+    <line x1="44" y1="66" x2="138" y2="52"/><line x1="44" y1="66" x2="138" y2="102"/>
+    <line x1="44" y1="102" x2="138" y2="52"/><line x1="44" y1="102" x2="138" y2="102"/>
+    <line x1="44" y1="102" x2="138" y2="126"/>
+    <line x1="138" y1="52" x2="232" y2="82"/><line x1="138" y1="102" x2="232" y2="82"/>
+    <line x1="138" y1="126" x2="232" y2="108"/>
   </g>
 
-  <!-- Animated Data Packets -->
-  <circle r="3.5" fill="#22d3ee"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
-  <circle r="3.5" fill="#818cf8"><animateMotion dur="2.6s" begin="0.5s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
-  <circle r="3.5" fill="#a855f7"><animateMotion dur="2.4s" begin="1.1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
-  <circle r="3" fill="#34d399"><animateMotion dur="2.8s" begin="1.6s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+  <circle r="3.5" fill="#22d3ee"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="3.5" fill="#818cf8"><animateMotion dur="2.5s" begin="0.5s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <circle r="3.5" fill="#a855f7"><animateMotion dur="2.2s" begin="1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
 
-  <!-- Nodes -->
-  <g fill="#050816" stroke="#22d3ee" stroke-width="1.8">
-    <circle cx="60" cy="72" r="6"/><circle cx="60" cy="105" r="6"/><circle cx="60" cy="138" r="6"/>
+  <g fill="#050816" stroke="#22d3ee" stroke-width="1.8"><circle cx="44" cy="66" r="5.5"/><circle cx="44" cy="102" r="5.5"/></g>
+  <g fill="#050816" stroke="#818cf8" stroke-width="1.8"><circle cx="138" cy="52" r="5.5"/><circle cx="138" cy="102" r="6"/><circle cx="138" cy="126" r="5.5"/></g>
+  <g fill="#050816" stroke="#34d399" stroke-width="1.8">
+    <circle cx="232" cy="82" r="7"><animate attributeName="r" values="6;9;6" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="232" cy="108" r="6"/>
   </g>
-  <g fill="#050816" stroke="#818cf8" stroke-width="1.8">
-    <circle cx="155" cy="58" r="6"/><circle cx="155" cy="105" r="7"/><circle cx="155" cy="152" r="6"/>
-  </g>
-  <g fill="#050816" stroke="#a855f7" stroke-width="1.8">
-    <circle cx="245" cy="86" r="7"/><circle cx="245" cy="124" r="7"/>
-  </g>
-  <circle cx="320" cy="105" r="9" fill="#050816" stroke="#34d399" stroke-width="2">
-    <animate attributeName="r" values="8;11;8" dur="2s" repeatCount="indefinite"/>
-  </circle>
 
-  <text x="24" y="198" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="800" fill="#f8fafc">LLM Agents &amp; Applied AI</text>
-  <text x="24" y="220" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#94a3b8">Python · Gemini · RAG · NumPy</text>
+  <text x="18" y="164" font-family="'Segoe UI', Inter, sans-serif" font-size="16" font-weight="800" fill="#f8fafc">LLM Agents &amp; ML</text>
+  <text x="18" y="186" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#94a3b8">Python · Gemini · RAG</text>
 </svg>
