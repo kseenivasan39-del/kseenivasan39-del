@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051024"/>
+      <stop offset="55%" stop-color="#0a1c3a"/>
+      <stop offset="100%" stop-color="#0f2952"/>
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="skyGlow" cx="84%" cy="48%" r="44%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e40af" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="280" rx="18" fill="url(#bg)" stroke="#1d4ed8" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect width="880" height="280" rx="18" fill="url(#dots)"/>
+  <rect width="880" height="280" rx="18" fill="url(#skyGlow)"/>
+  <rect x="36" y="0" width="180" height="3" rx="1.5" fill="#38bdf8"/>
+
+  <!-- Subtle PCB Traces on Top Right -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M 560 0 L 560 28 L 584 52 L 640 52"/>
+    <circle cx="640" cy="52" r="3" fill="#38bdf8" fill-opacity="0.35"/>
+    <path d="M 600 0 L 600 20 L 620 40 L 665 40"/>
+    <circle cx="665" cy="40" r="3" fill="#ffffff" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Status Pill -->
+  <rect x="36" y="26" width="268" height="28" rx="14" fill="#0c2447" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <circle cx="54" cy="40" r="4.5" fill="#ffffff">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="68" y="44" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#e0f2fe">ACTIVE · DATHEON BACKEND INTERN</text>
+
+  <!-- Typography -->
+  <text x="36" y="102" font-family="'Segoe UI', Inter, sans-serif" font-size="42" font-weight="800" fill="url(#skyGrad)">Anish Seenivasan</text>
+  <text x="36" y="138" font-family="'JetBrains Mono', monospace" font-size="13.5" font-weight="600" fill="#7dd3fc">AERONAUTICS (IITM)  ·  EEE (UCEN)  ·  CS (UoPeople)</text>
+  <text x="36" y="176" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" fill="#f0f9ff">Engineering autonomous AI systems, SAR satellite telemetry,</text>
+  <text x="36" y="200" font-family="'Segoe UI', Inter, sans-serif" font-size="16.5" fill="#f0f9ff">and scalable backends with Python, TypeScript &amp; AWS.</text>
+
+  <!-- CTA -->
+  <rect x="36" y="222" width="224" height="36" rx="8" fill="#ffffff"/>
+  <text x="148" y="245" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="14" font-weight="800" fill="#0a1c3a">Explore 25 Repositories →</text>
+
+  <!-- Right Side: Detailed Vector Rocket + Launch Plume + Stars -->
+  <g fill="#ffffff" opacity="0.75">
+    <circle cx="635" cy="68" r="1.5"/><circle cx="820" cy="72" r="2"/><circle cx="795" cy="195" r="1.5"/><circle cx="655" cy="215" r="1.2"/>
+  </g>
+  <path d="M 620 235 Q 690 190, 745 145" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 5" stroke-opacity="0.7"/>
+
+  <!-- Rocket Group (Tilted 35deg, gentle float animation) -->
+  <g transform="translate(745, 132) rotate(35)">
+    <animateTransform attributeName="transform" type="translate" values="745,132; 751,124; 745,132" dur="2.8s" repeatCount="indefinite" additive="sum"/>
+    <!-- Exhaust Flame -->
+    <path d="M -8 46 Q 0 88, 8 46 Z" fill="#38bdf8" opacity="0.85">
+      <animate attributeName="d" values="M -8 46 Q 0 88, 8 46 Z; M -10 46 Q 0 102, 10 46 Z; M -8 46 Q 0 88, 8 46 Z" dur="0.45s" repeatCount="indefinite"/>
+    </path>
+    <path d="M -4 46 Q 0 72, 4 46 Z" fill="#ffffff">
+      <animate attributeName="d" values="M -4 46 Q 0 72, 4 46 Z; M -5 46 Q 0 82, 5 46 Z; M -4 46 Q 0 72, 4 46 Z" dur="0.35s" repeatCount="indefinite"/>
+    </path>
+    <!-- Fins -->
+    <path d="M -16 20 L -30 46 L -14 40 Z" fill="#2563eb" stroke="#38bdf8" stroke-width="1.2"/>
+    <path d="M 16 20 L 30 46 L 14 40 Z" fill="#2563eb" stroke="#38bdf8" stroke-width="1.2"/>
+    <!-- Body -->
+    <path d="M 0 -58 C 16 -32, 18 10, 14 44 L -14 44 C -18 10, -16 -32, 0 -58 Z" fill="#ffffff" stroke="#38bdf8" stroke-width="1.5"/>
+    <!-- Nose Cone Accent -->
+    <path d="M 0 -58 C 9 -43, 13 -28, 14 -18 L -14 -18 C -13 -28, -9 -43, 0 -58 Z" fill="#38bdf8"/>
+    <!-- Porthole Window -->
+    <circle cx="0" cy="4" r="8" fill="#0a1c3a" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="-2" cy="2" r="2.5" fill="#bae6fd"/>
+  </g>
+</svg>
