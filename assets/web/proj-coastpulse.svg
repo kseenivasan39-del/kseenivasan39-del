@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 196" width="100%" height="196">
-  <rect width="580" height="196" rx="16" fill="#070b14" stroke="#1e293b" stroke-width="1.4"/>
-  <rect x="26" y="22" width="144" height="24" rx="12" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.5"/>
-  <text x="98.0" y="38" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#38bdf8">SATELLITE / SAR</text>
-  <text x="554" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="#64748b">OPEN REPO ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 222" width="100%">
+  <rect width="580" height="222" rx="16" fill="#070b14" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="28" y="24" width="153.5" height="26" rx="13" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="104.75" y="41" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#38bdf8">SATELLITE / SAR</text>
+  <text x="552" y="41" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="#64748b">OPEN REPO ↗</text>
 
-  <text x="26" y="82" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="24" font-weight="800" fill="#f8fafc">CoastPulse</text>
-  <text x="26" y="112" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5" fill="#94a3b8">NASA Space Apps coastal intelligence powered by SAR satellite</text>
-  <text x="26" y="131" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="13.5" fill="#94a3b8">observations.</text>
+  <text x="28" y="88" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="25" font-weight="800" fill="#f8fafc">CoastPulse</text>
+  <text x="28" y="120" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" fill="#94a3b8">NASA Space Apps coastal intelligence powered by SAR</text>
+  <text x="28" y="142" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" fill="#94a3b8">satellite observations.</text>
 
-  <rect x="26" y="146" width="88" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="69.8" y="163" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">SAR Data</text><rect x="123.6" y="146" width="104" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="175.6" y="163" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">TypeScript</text><rect x="237.6" y="146" width="71" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="273.2" y="163" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">Python</text><rect x="318.79999999999995" y="146" width="71" height="26" rx="6" fill="#0f172a" stroke="#1e293b"/><text x="354.4" y="163" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#cbd5e1">Docker</text>
+  <rect x="28" y="168" width="91" height="28" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1.1"/><text x="73.6" y="186" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#cbd5e1">SAR Data</text><rect x="129.2" y="168" width="108" height="28" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1.1"/><text x="183.2" y="186" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#cbd5e1">TypeScript</text><rect x="247.2" y="168" width="74" height="28" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1.1"/><text x="284.4" y="186" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#cbd5e1">Python</text><rect x="331.6" y="168" width="74" height="28" rx="7" fill="#0f172a" stroke="#1e293b" stroke-width="1.1"/><text x="368.8" y="186" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#cbd5e1">Docker</text>
 </svg>
