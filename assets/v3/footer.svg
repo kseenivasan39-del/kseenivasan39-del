@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 84" width="100%">
+  <rect width="880" height="84" rx="14" fill="#04110e" stroke="#134e3a" stroke-width="1.5"/>
+  <rect x="28" y="0" width="140" height="3" rx="1.5" fill="#10b981"/>
+  <text x="28" y="37" font-family="'Segoe UI', Inter, sans-serif" font-size="17" font-weight="800" fill="#fafafa">Let's build something ambitious.</text>
+  <text x="28" y="60" font-family="'JetBrains Mono', monospace" font-size="12" fill="#a7f3d0">Nagercoil, India · Open to AI/ML, Backend &amp; Aerospace Software Roles</text>
+  <rect x="630" y="22" width="222" height="38" rx="9" fill="#071e17" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="741" y="46" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="600" fill="#a3e635">kseenivasan39@gmail.com</text>
+</svg>
