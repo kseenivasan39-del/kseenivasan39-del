@@ -79,7 +79,7 @@
 
 <br><br>
 
-<img width="100%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kseenivasan39-del&bg_color=07162e&color=bae6fd&line=38bdf8&point=ffffff&area=true&border_color=1d4ed8&radius=14">
+<img width="100%" alt="Contribution Activity Graph" src="./assets/v9/activity-graph.svg">
 
 <br><br>
 
